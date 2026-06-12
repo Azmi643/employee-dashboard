@@ -35,36 +35,37 @@ const Toggle = ({ isEnabled, onToggle }) => (
 
 // --- Mock Data ---
 const initialEmployees = [
-    { name: "Meera Mehta", email: "meera.mehta@northwind.co", dept: "Engineering", role: "Backend Engineer", joined: "Aug 12, 2024", salary: "₹77,70,000", city: "Delhi" },
-  { name: "Ananya Verma", email: "ananya.verma@northwind.co", dept: "HR", role: "People Ops", joined: "Jun 1, 2024", salary: "₹1,03,50,000", city: "Jaipur" },
-  { name: "Priya Malhotra", email: "priya.malhotra@northwind.co", dept: "Sales", role: "BDR", joined: "Apr 1, 2024", salary: "₹1,08,50,000", city: "Mumbai" },
-  { name: "Sara Bose", email: "sara.bose@northwind.co", dept: "Marketing", role: "Content Strategist", joined: "Jan 27, 2023", salary: "₹1,13,50,000", city: "Pune" },
-  { name: "Sara Joshi", email: "sara.joshi@northwind.co", dept: "Design", role: "UX Researcher", joined: "Nov 27, 2022", salary: "₹39,50,000", city: "Bangalore" },
-  { name: "Vikram Singh", email: "vikram@northwind.co", dept: "Sales", role: "Lead", joined: "Mar 20, 2025", salary: "₹1,20,00,000", city: "Delhi" },
-  { name: "Kavita Joshi", email: "kavita@northwind.co", dept: "Design", role: "UI/UX", joined: "Apr 5, 2025", salary: "₹88,00,000", city: "Jaipur" },
-  { name: "Amit Verma", email: "amit@northwind.co", dept: "Engineering", role: "Backend", joined: "May 12, 2025", salary: "₹99,00,000", city: "Mumbai" },
-  { name: "Neha Gupta", email: "neha@northwind.co", dept: "HR", role: "Admin", joined: "Jun 1, 2025", salary: "₹75,00,000", city: "Pune" },
-  { name: "Sanjay Kumar", email: "sanjay@northwind.co", dept: "Sales", role: "Executive", joined: "Jul 8, 2025", salary: "₹60,00,000", city: "Bangalore" },
-  { name: "Isha Desai", email: "isha@northwind.co", dept: "Marketing", role: "SEO", joined: "Aug 15, 2025", salary: "₹85,00,000", city: "Delhi" },
-  { name: "Arjun Reddy", email: "arjun@northwind.co", dept: "Engineering", role: "Frontend", joined: "Sep 22, 2025", salary: "₹1,05,00,000", city: "Jaipur" },
-  { name: "Kiran Patel", email: "kiran@northwind.co", dept: "Design", role: "Graphic", joined: "Oct 30, 2025", salary: "₹70,00,000", city: "Mumbai" },
-  { name: "Rahul Mishra", email: "rahul@northwind.co", dept: "HR", role: "Recruiter", joined: "Nov 5, 2025", salary: "₹80,00,000", city: "Pune" },
-  { name: "Sunita Nair", email: "sunita@northwind.co", dept: "Sales", role: "Manager", joined: "Dec 12, 2025", salary: "₹1,40,00,000", city: "Bangalore" },
-  { name: "Deepak Sharma", email: "deepak@northwind.co", dept: "Engineering", role: "DevOps", joined: "Jan 5, 2026", salary: "₹1,25,00,000", city: "Delhi" },
-  { name: "Anita Bose", email: "anita@northwind.co", dept: "Marketing", role: "Content", joined: "Feb 10, 2026", salary: "₹90,00,000", city: "Jaipur" },
-  { name: "Manish Tyagi", email: "manish@northwind.co", dept: "Engineering", role: "QA", joined: "Mar 15, 2026", salary: "₹85,00,000", city: "Mumbai" },
-  { name: "Pooja Hegde", email: "pooja@northwind.co", dept: "Design", role: "Animator", joined: "Apr 2, 2026", salary: "₹92,00,000", city: "Pune" },
-  { name: "Vijay Malya", email: "vijay@northwind.co", dept: "Sales", role: "Lead", joined: "Apr 10, 2026", salary: "₹1,50,00,000", city: "Bangalore" },
-  { name: "Richa Chaddha", email: "richa@northwind.co", dept: "HR", role: "L&D", joined: "Apr 25, 2026", salary: "₹95,00,000", city: "Delhi" },
-  { name: "Tushar Kapoor", email: "tushar@northwind.co", dept: "Engineering", role: "Cloud", joined: "May 5, 2026", salary: "₹1,15,00,000", city: "Pune" },
-  { name: "Megha Gulzar", email: "megha@northwind.co", dept: "Marketing", role: "PR", joined: "May 15, 2026", salary: "₹1,00,00,000", city: "Jaipur" },
-  { name: "Kabir Singh", email: "kabir@northwind.co", dept: "Design", role: "Director", joined: "May 20, 2026", salary: "₹1,60,00,000", city: "Mumbai" },
-  { name: "Zoya Khan", email: "zoya@northwind.co", dept: "Engineering", role: "Tech Lead", joined: "May 25, 2026", salary: "₹1,45,00,000", city: "Bangalore" },
-  { name: "Rahul Dravid", email: "rahuld@northwind.co", dept: "Sales", role: "Manager", joined: "Jun 1, 2026", salary: "₹1,30,00,000", city: "Delhi" },
-  { name: "Sana Khan", email: "sana@northwind.co", dept: "HR", role: "Manager", joined: "Jun 5, 2026", salary: "₹1,10,00,000", city: "Pune" },
-  { name: "Vicky Kaushal", email: "vicky@northwind.co", dept: "Engineering", role: "SDE", joined: "Jun 8, 2026", salary: "₹1,35,00,000", city: "Jaipur" },
-  { name: "Riya Sharma", email: "riya@northwind.co", dept: "Design", role: "UI Designer", joined: "Jun 9, 2026", salary: "₹95,00,000", city: "Mumbai" },
-  { name: "Azmi", email: "azminew@12gmail.com", dept: "Design", role: "Frontend Engineer", joined: "Jun 10, 2026", salary: "₹15,000", city: "Delhi" }
+  {id: 1, name: "Meera Mehta", email: "meera.mehta@northwind.co", dept: "Engineering", role: "Backend Engineer", joined: "Aug 12, 2024", salary: "₹77,70,000", city: "Delhi" },
+  
+  {id: 2, name: "Ananya Verma", email: "ananya.verma@northwind.co", dept: "HR", role: "People Ops", joined: "Jun 1, 2024", salary: "₹1,03,50,000", city: "Jaipur" },
+  {id: 3, name: "Priya Malhotra", email: "priya.malhotra@northwind.co", dept: "Sales", role: "BDR", joined: "Apr 1, 2024", salary: "₹1,08,50,000", city: "Mumbai" },
+  {id: 4, name: "Sara Bose", email: "sara.bose@northwind.co", dept: "Marketing", role: "Content Strategist", joined: "Jan 27, 2023", salary: "₹1,13,50,000", city: "Pune" },
+  {id: 5, name: "Sara Joshi", email: "sara.joshi@northwind.co", dept: "Design", role: "UX Researcher", joined: "Nov 27, 2022", salary: "₹39,50,000", city: "Bangalore" },
+  {id:6, name: "Vikram Singh", email: "vikram@northwind.co", dept: "Sales", role: "Lead", joined: "Mar 20, 2025", salary: "₹1,20,00,000", city: "Delhi" },
+  {id:7, name: "Kavita Joshi", email: "kavita@northwind.co", dept: "Design", role: "UI/UX", joined: "Apr 5, 2025", salary: "₹88,00,000", city: "Jaipur" },
+  {id:8,name: "Amit Verma", email: "amit@northwind.co", dept: "Engineering", role: "Backend", joined: "May 12, 2025", salary: "₹99,00,000", city: "Mumbai" },
+  {id:9,name: "Neha Gupta", email: "neha@northwind.co", dept: "HR", role: "Admin", joined: "Jun 1, 2025", salary: "₹75,00,000", city: "Pune" },
+  {id:10, name: "Sanjay Kumar", email: "sanjay@northwind.co", dept: "Sales", role: "Executive", joined: "Jul 8, 2025", salary: "₹60,00,000", city: "Bangalore" },
+  {id:11, name: "Isha Desai", email: "isha@northwind.co", dept: "Marketing", role: "SEO", joined: "Aug 15, 2025", salary: "₹85,00,000", city: "Delhi" },
+  {id:12, name: "Arjun Reddy", email: "arjun@northwind.co", dept: "Engineering", role: "Frontend", joined: "Sep 22, 2025", salary: "₹1,05,00,000", city: "Jaipur" },
+  {id:13, name: "Kiran Patel", email: "kiran@northwind.co", dept: "Design", role: "Graphic", joined: "Oct 30, 2025", salary: "₹70,00,000", city: "Mumbai" },
+  {id:14, name: "Rahul Mishra", email: "rahul@northwind.co", dept: "HR", role: "Recruiter", joined: "Nov 5, 2025", salary: "₹80,00,000", city: "Pune" },
+  {id:15, name: "Sunita Nair", email: "sunita@northwind.co", dept: "Sales", role: "Manager", joined: "Dec 12, 2025", salary: "₹1,40,00,000", city: "Bangalore" },
+  {id:16, name: "Deepak Sharma", email: "deepak@northwind.co", dept: "Engineering", role: "DevOps", joined: "Jan 5, 2026", salary: "₹1,25,00,000", city: "Delhi" },
+  {id:17, name: "Anita Bose", email: "anita@northwind.co", dept: "Marketing", role: "Content", joined: "Feb 10, 2026", salary: "₹90,00,000", city: "Jaipur" },
+  {id:18, name: "Manish Tyagi", email: "manish@northwind.co", dept: "Engineering", role: "QA", joined: "Mar 15, 2026", salary: "₹85,00,000", city: "Mumbai" },
+  {id:19, name: "Pooja Hegde", email: "pooja@northwind.co", dept: "Design", role: "Animator", joined: "Apr 2, 2026", salary: "₹92,00,000", city: "Pune" },
+  {id:20, name: "Vijay Malya", email: "vijay@northwind.co", dept: "Sales", role: "Lead", joined: "Apr 10, 2026", salary: "₹1,50,00,000", city: "Bangalore" },
+  {id:21, name: "Richa Chaddha", email: "richa@northwind.co", dept: "HR", role: "L&D", joined: "Apr 25, 2026", salary: "₹95,00,000", city: "Delhi" },
+  {id:22,name: "Tushar Kapoor", email: "tushar@northwind.co", dept: "Engineering", role: "Cloud", joined: "May 5, 2026", salary: "₹1,15,00,000", city: "Pune" },
+  {id:23, name: "Megha Gulzar", email: "megha@northwind.co", dept: "Marketing", role: "PR", joined: "May 15, 2026", salary: "₹1,00,00,000", city: "Jaipur" },
+  {id:24, name: "Kabir Singh", email: "kabir@northwind.co", dept: "Design", role: "Director", joined: "May 20, 2026", salary: "₹1,60,00,000", city: "Mumbai" },
+  {id:25, name: "Zoya Khan", email: "zoya@northwind.co", dept: "Engineering", role: "Tech Lead", joined: "May 25, 2026", salary: "₹1,45,00,000", city: "Bangalore" },
+  {id:26, name: "Rahul Dravid", email: "rahuld@northwind.co", dept: "Sales", role: "Manager", joined: "Jun 1, 2026", salary: "₹1,30,00,000", city: "Delhi" },
+  {id:27, name: "Sana Khan", email: "sana@northwind.co", dept: "HR", role: "Manager", joined: "Jun 5, 2026", salary: "₹1,10,00,000", city: "Pune" },
+  {id:28, name: "Vicky Kaushal", email: "vicky@northwind.co", dept: "Engineering", role: "SDE", joined: "Jun 8, 2026", salary: "₹1,35,00,000", city: "Jaipur" },
+  {id:29, name: "Riya Sharma", email: "riya@northwind.co", dept: "Design", role: "UI Designer", joined: "Jun 9, 2026", salary: "₹95,00,000", city: "Mumbai" },
+  {id:30, name: "Azmi", email: "azminew@12gmail.com", dept: "Design", role: "Frontend Engineer", joined: "Jun 10, 2026", salary: "₹15,000", city: "Delhi" }
 
 
 ];
@@ -150,16 +151,24 @@ const Dashboard = () => {
     }
     setEditingSalaryId(null);
   };
+  
 
   // Unique lists for filters
   const uniqueCities = ["All", ...new Set(employees.map(e => e.city))];
   const uniqueDepts = ["All", ...new Set(employees.map(e => e.dept))];
 
   // Filter logic
+  // Combined Filter logic (Search + City + Dept)
   const filteredEmployees = employees.filter(emp => {
+    // 1. Search bar ka logic (Naam se search karne ke liye)
+    const matchSearch = searchTerm.trim() === "" || emp.name.toLowerCase().includes(searchTerm.toLowerCase());
+    
+    // 2. Dropdown filters ka logic (City aur Dept)
     const matchCity = filterCity === 'All' || emp.city === filterCity;
     const matchDept = filterDept === 'All' || emp.dept === filterDept;
-    return matchCity && matchDept;
+    
+    // Teeno conditions match honi chahiye
+    return matchSearch && matchCity && matchDept;
   });
   const totalAnnualSalary = employees.reduce((acc, emp) => {
   // 1. emp.salary se ₹ aur comma (,) hata do
@@ -171,6 +180,7 @@ const Dashboard = () => {
 const payrollAmount = totalAnnualSalary / 12;
 
 
+console.log({editingSalaryId, editSalaryValue, totalAnnualSalary, payrollAmount});
   if (!isLoggedIn) {
     return (
       <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
@@ -230,31 +240,44 @@ const payrollAmount = totalAnnualSalary / 12;
       <main className="flex-1 overflow-auto w-full">
         {/* Header */}
         <header className="h-20 bg-white border-b flex items-center justify-between px-4 sm:px-8 sticky top-0 z-30">
+          
           <div className="flex items-center gap-3 sm:gap-4">
-            <button onClick={() => setIsSidebarOpen(!isSidebarOpen)} className="p-2 hover:bg-slate-100 rounded-lg text-slate-600 flex-shrink-0"><Menu size={20} /></button>
-            <div className="hidden sm:block">
-              <h2 className="text-xl font-bold">
-                {activePage === 'dashboard' ? 'Dashboard' : 
-                 activePage === 'settings' ? 'Settings' : 
-                 activePage === 'salaries' ? 'Employee Salaries' : 'Employees'}
-              </h2>
-              <p className="text-slate-500 text-sm truncate max-w-xs">
-                {activePage === 'settings' ? 'Company profile, policies and notifications' : 
-                 activePage === 'salaries' ? 'Manage and update employee compensation' : 
-                 activePage === 'employees' ? 'View and filter employee directory' : "Welcome back — here's what's happening today."}
-              </p>
-            </div>
-          </div>
-          <div className="flex items-center gap-3 sm:gap-4">
-           <div className="relative hidden md:block">
-  <Search className="absolute left-3 top-2.5 text-slate-400" size={18} />
-  <input 
-    className="border rounded-lg pl-10 pr-4 py-2 text-sm w-48 lg:w-72" 
-    placeholder="Search employees..." 
-    value={searchTerm}
-    onChange={(e) => setSearchTerm(e.target.value)}
-  />
+  <button onClick={() => setIsSidebarOpen(!isSidebarOpen)} className="p-2 hover:bg-slate-100 rounded-lg text-slate-600 flex-shrink-0">
+    <Menu size={20} />
+  </button>
+  <div className="hidden sm:block">
+    <h2 className="text-xl font-bold">
+      {activePage === 'dashboard' ? 'Dashboard' : 
+       activePage === 'settings' ? 'Settings' : 
+       activePage === 'salaries' ? 'Employee Salaries' : 'Employees'}
+    </h2>
+    <p className="text-slate-500 text-sm truncate max-w-xs">
+      {activePage === 'settings' ? 'Company profile, policies and notifications' : 
+       activePage === 'salaries' ? 'Manage and update employee compensation' : 
+       activePage === 'employees' ? 'View and filter employee directory' : "Welcome back — here's what's happening today."}
+    </p>
+  </div>
 </div>
+
+<div className="flex items-center gap-3 sm:gap-4">
+  
+  {/* YAHAN KARENGE ADD: Bas is search wale div ko condition ke andar daal diya */}
+  {activePage === 'employees' && (
+    <div className="relative hidden md:block">
+      <Search className="absolute left-3 top-2.5 text-slate-400" size={16} />
+      <input 
+        type="text"
+        className="border rounded-lg pl-9 pr-4 py-1.5 text-sm w-48 sm:w-64 focus:outline-none focus:border-blue-500 bg-slate-50" 
+        placeholder="Search employee by name..." 
+        value={searchTerm}
+        onChange={(e) => setSearchTerm(e.target.value)}
+      />
+    </div>
+  )}
+  {/* Condition yahan band ho gayi */}
+
+  {/* Iske niche tumhare baaki ke button honge (jaise Add Employee, Bell icon, Profile etc.) */}
+  
             <button onClick={() => setIsAddModalOpen(true)} className="flex items-center gap-1 sm:gap-2 bg-slate-900 text-white px-3 sm:px-5 py-2 rounded-lg text-xs sm:text-sm font-semibold hover:bg-slate-800 transition whitespace-nowrap">
               <Plus size={18} /> <span className="hidden sm:inline">Add employee</span>
             </button>
@@ -423,49 +446,71 @@ const payrollAmount = totalAnnualSalary / 12;
                       <th className="pb-3 font-medium text-right">ACTION</th>
                     </tr>
                   </thead>
-                  <tbody>
-                    {filteredEmployees.map((emp, i) => (
-                      <tr key={emp.id} className="border-b last:border-none hover:bg-slate-50">
-                        <td className="py-4">
-                          <p className="font-bold">{emp.name}</p>
-                          <p className="text-slate-500 text-xs">{emp.id}</p>
-                        </td>
-                        <td className="py-4"><span className="bg-slate-100 px-2 py-1 rounded text-xs">{emp.dept}</span></td>
-                        <td className="py-4 text-slate-600">{emp.role}</td>
-                        <td className="py-4 font-bold">
-                          {editingSalaryId === emp.id ? (
-                            <div className="flex items-center gap-2">
-                              <span className="text-slate-500">₹</span>
-                              <input 
-                                type="number" 
-                                autoFocus
-                                value={editSalaryValue} 
-                                onChange={(e) => setEditSalaryValue(e.target.value)} 
-                                className="border border-blue-400 rounded px-2 py-1 w-32 focus:outline-none"
-                              />
-                            </div>
-                          ) : (
-                            `${emp.salary}`
-                          )}
-                        </td>
-                        <td className="py-4 text-right">
-                          {editingSalaryId === emp.id ? (
-                             <div className="flex justify-end gap-2">
-                               <button onClick={() => setEditingSalaryId(null)} className="p-1.5 text-slate-500 hover:bg-slate-200 rounded"><X size={16}/></button>
-                               <button onClick={() => handleSaveSalary(emp.id)} className="p-1.5 bg-blue-600 text-white hover:bg-blue-700 rounded"><Check size={16}/></button>
-                             </div>
-                          ) : (
-                            <button 
-                              onClick={() => { setEditingSalaryId(emp.id); setEditSalaryValue(emp.numericSalary.toString()); }} 
-                              className="text-blue-600 hover:text-blue-800 p-1 flex items-center gap-1 justify-end w-full"
-                            >
-                              <Edit2 size={16} /> <span className="text-xs font-semibold">Edit</span>
-                            </button>
-                          )}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
+                 <tbody>
+  {filteredEmployees.map((emp) => (
+    <tr key={emp.id} className="border-b last:border-none hover:bg-slate-50">
+      
+      {/* Name aur ID */}
+      <td className="py-4">
+        <p className="font-bold">{emp.name}</p>
+        <p className="text-slate-500 text-xs">{emp.id}</p>
+      </td>
+      
+      {/* Department */}
+      <td className="py-4">
+        <span className="bg-slate-100 px-2 py-1 rounded text-xs">{emp.dept}</span>
+      </td>
+      
+      {/* Role */}
+      <td className="py-4 text-slate-600">{emp.role}</td>
+      
+      {/* Salary Column */}
+      <td className="py-4 font-bold">
+        {editingSalaryId === emp.id ? (
+          <div className="flex items-center gap-2">
+            <span className="text-slate-500">₹</span>
+            <input 
+              type="number" 
+              autoFocus
+              value={editSalaryValue} 
+              onChange={(e) => setEditSalaryValue(e.target.value)} 
+              className="border border-blue-400 rounded px-2 py-1 w-32 focus:outline-none"
+            />
+          </div>
+        ) : (
+          `${emp.salary}`
+        )}
+      </td>
+      
+      {/* Action Column (Edit / Save / Cancel) */}
+      <td className="py-4 text-right">
+        {editingSalaryId === emp.id ? (
+           <div className="flex justify-end gap-2">
+             <button 
+               onClick={() => handleSaveSalary(emp.id)} 
+               className="px-3 py-1.5 bg-blue-600 text-white hover:bg-blue-700 rounded text-xs font-semibold"
+             >
+               Save
+             </button>
+             <button 
+               onClick={() => setEditingSalaryId(null)} 
+               className="px-3 py-1.5 bg-slate-200 text-slate-700 hover:bg-slate-300 rounded text-xs font-semibold"
+             >
+               Cancel
+             </button>
+           </div>
+        ) : (
+          <button 
+            onClick={() => { setEditingSalaryId(emp.id); setEditSalaryValue(emp.numericSalary.toString()); }} 
+            className="text-blue-600 hover:text-blue-800 p-1 flex items-center gap-1 justify-end w-full"
+          >
+            <Edit2 size={16} /> <span className="text-xs font-semibold">Edit</span>
+          </button>
+        )}
+      </td>
+    </tr>
+  ))}
+</tbody>
                 </table>
               </div>
             </div>
